@@ -29,3 +29,6 @@ Example (not a real product): $30 bottle, 60 capsules, 2 per serving = 30 servin
 [Kollagen Intensiv review](https://www.healthworldweb.com/kollagen-intensiv-review/)
 
 Maintained by the Health World
+
+
+Related reading: our sister site Healthy Supplements Hub, also published by the Health World Web editorial team, has a guide on [how to read a supplement label](https://www.healthysupplements.us/how-to-read-a-supplement-label-directions-storage/). No affiliate link.
